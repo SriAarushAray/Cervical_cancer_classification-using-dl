@@ -1,0 +1,16 @@
+tensorflow==2.14.0
+tensorflow-addons==0.22.0
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+opencv-python
+imutils
+jupyter
+notebook
+jupyterlab
+h5py
+Pillow
+tqdm
